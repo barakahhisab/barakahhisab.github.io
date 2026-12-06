@@ -13,10 +13,10 @@ Static website for the Shohoz Hishab Android app.
 
 ## Publish with GitHub Pages
 1. Extract this ZIP.
-2. Upload the contents of this folder (not the ZIP itself) to the root of the `shohozhishaab.github.io` repository.
+2. Upload the contents of this folder (not the ZIP itself) to the root of the `shohozhishabapk.github.io` repository.
 3. Keep the `assets` folder and its contents in place (including the APK).
 4. Commit the changes.
-5. Open `https://shohozhishaab.github.io/`.
+5. Open `https://shohozhishabapk.github.io/`.
 
 Only change: the download button now links to the APK file. Design and theme are unchanged.
 Review the privacy policy against the app's actual data practices before publishing.
