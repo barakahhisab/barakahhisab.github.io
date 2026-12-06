@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://shohozhishaab.github.io/sitemap.xml
+Sitemap: https://shohozhishabapk.github.io/sitemap.xml
