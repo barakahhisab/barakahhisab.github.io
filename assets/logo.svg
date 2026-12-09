@@ -1,7 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
-<rect width="120" height="120" rx="30" fill="#E58A18"/>
-<path d="M25 61a35 35 0 1 0 35-35A29 29 0 1 1 25 61Z" fill="#fff"/>
-<rect x="63" y="42" width="31" height="42" rx="6" fill="#fff"/>
-<rect x="69" y="49" width="19" height="5" rx="2.5" fill="#E58A18"/>
-<g fill="#E58A18"><circle cx="73" cy="63" r="3"/><circle cx="84" cy="63" r="3"/><circle cx="73" cy="74" r="3"/><circle cx="84" cy="74" r="3"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 190" role="img" aria-label="Barakah Hisab logo">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFB45E"/><stop offset="1" stop-color="#EE6F08"/></linearGradient>
+    <mask id="m"><rect width="190" height="190" fill="#000"/><circle cx="90" cy="95" r="62" fill="#fff"/><circle cx="121" cy="82" r="52" fill="#000"/></mask>
+  </defs>
+  <rect width="190" height="190" rx="44" fill="url(#g)"/>
+  <rect width="190" height="190" mask="url(#m)" fill="#fff"/>
+  <rect x="102" y="54" width="56" height="72" rx="12" fill="#fff"/>
+  <rect x="109" y="62" width="42" height="15" rx="4.5" fill="#F07A12"/>
+  <g fill="#F07A12"><circle cx="117" cy="92" r="4.6"/><circle cx="143" cy="92" r="4.6"/><circle cx="117" cy="106" r="4.6"/><circle cx="143" cy="106" r="4.6"/><circle cx="117" cy="120" r="4.6"/><circle cx="143" cy="120" r="4.6"/></g>
 </svg>
