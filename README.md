@@ -1,22 +1,22 @@
-# Barakah Hisab Website
+# Barakah Hisab — website
 
-Static website for the Barakah Hisab Android app.
+Static site for https://barakahhishab.github.io/ (GitHub Pages). Files:
 
-## Files
-- `index.html` — homepage
-- `style.css` — responsive styling
-- `script.js` — mobile navigation and footer year
-- `privacy.html` — privacy policy draft (review and complete before publishing)
-- `assets/logo.png` — supplied Barakah Hisab app icon
-- `assets/app-screen-*.jpg` — app screenshots
-- `assets/Barakah-Hisab-1.6.4.apk` — Android APK for direct download
+- `index.html` — home page (features, app preview, APK download, FAQ)
+- `privacy.html` — privacy policy (Bangla + English). Needed for the Google Play listing.
+- `404.html`, `sitemap.xml`, `robots.txt`
+- `style.css`, `script.js`
+- `assets/` — `logo.png`, `logo.svg`, `app-screen-1..4.jpg` (screenshots used on the page), `app-screen-5.jpg` (spare)
 
-## Publish with GitHub Pages
-1. Extract this ZIP.
-2. Upload the contents of this folder (not the ZIP itself) to the root of the `barakahhishab.github.io` repository.
-3. Keep the `assets` folder and its contents in place (including the APK).
-4. Commit the changes.
-5. Open `https://barakahhishab.github.io/`.
+## Releasing a new app version
 
-Only change: the download button now links to the APK file. Design and theme are unchanged.
-Review the privacy policy against the app's actual data practices before publishing.
+1. Build the signed APK with GitHub Actions in the app repository and download the artifact.
+2. Rename the file to **`Barakah-Hisab.apk`** and upload it to `assets/` here (replace the old file).
+3. Update the version text: in `index.html` search for `1.7.1` (the `softwareVersion` line and the `dl-meta` list) and change both.
+4. Commit. GitHub Pages republishes in about a minute.
+
+## Before submitting to Google Play
+
+- Privacy policy URL to enter in Play Console: `https://barakahhishab.github.io/privacy.html`
+- Add a contact email to the "Contact" section of `privacy.html` if you want one (it currently links to the GitHub profile).
+- If the app later gets login or cloud backup, update `privacy.html` first.
