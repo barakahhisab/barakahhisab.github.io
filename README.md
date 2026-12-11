@@ -20,3 +20,9 @@ Static site for https://barakahhishab.github.io/ (GitHub Pages). Files:
 - Privacy policy URL to enter in Play Console: `https://barakahhishab.github.io/privacy.html`
 - Add a contact email to the "Contact" section of `privacy.html` if you want one (it currently links to the GitHub profile).
 - If the app later gets login or cloud backup, update `privacy.html` first.
+
+## Languages
+
+The site is bilingual (Bangla / English). It picks the language automatically (Bangla if the visitor's browser language is Bangla, the region is Bangladesh, or the time zone is Asia/Dhaka; otherwise English) and has a language button in the header. The choice is remembered in the browser.
+
+To edit text: every translated element has its Bangla text inside the tag and the English text in a `data-en="..."` attribute. Change both when you edit a sentence. `privacy.html` has the two languages in separate blocks (`lang-bn` and `lang-en`).

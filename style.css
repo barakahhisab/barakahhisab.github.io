@@ -36,3 +36,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #f2
 .not-found h1{font-size:64px;margin:0;color:#f28b1b}
 @media(max-width:800px){.steps{grid-template-columns:1fr}.dl-btn{width:100%}.doc{padding:26px 20px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* ---- language switch ---- */
+.lang-btn{border:1px solid #e7d9bd;background:#fff;color:#5f594e;border-radius:99px;padding:8px 15px;font:600 13px Inter,"Hind Siliguri",sans-serif;cursor:pointer;transition:background .2s,border-color .2s}
+.lang-btn:hover{background:#fff6e6;border-color:#f28b1b;color:#9a5a08}
+.js[lang="bn"] .lang-en{display:none}
+.js[lang="en"] .lang-bn{display:none}
+.js .lang-sep{display:none}
+html[lang="en"] body{font-family:Inter,"Hind Siliguri",system-ui,sans-serif}
+@media(max-width:800px){.lang-btn{align-self:flex-start;margin:6px 0}}
